@@ -1,0 +1,25 @@
+createCounter()
+
+↓
+
+count = 0
+
+↓
+
+returns function
+
+↓
+
+count survives
+
+↓
+
+1
+
+↓
+
+2
+
+↓
+
+3
